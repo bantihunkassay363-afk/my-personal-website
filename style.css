@@ -1,0 +1,378 @@
+/* ===== Basic page style ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6f1;
+  color: #14213d;
+  margin: 0;
+  line-height: 1.6;
+}
+
+a {
+  color: #1f7a4d;
+}
+
+/* ===== Top navbar ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 40px;
+  background-color: #14213d;
+  border-bottom: 1px solid rgba(242, 183, 5, 0.3);
+}
+
+.brand {
+  color: #f2b705;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 12px;
+}
+
+.navbar nav a:hover {
+  color: #f2b705;
+}
+
+.nav-btn {
+  margin-right: 0;
+}
+
+/* Section anchors don't hide under the sticky navbar */
+header,
+section {
+  scroll-margin-top: 70px;
+}
+
+/* ===== Hero ===== */
+header {
+  background-color: #14213d;
+  color: white;
+  padding: 50px 20px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.hero-text {
+  flex: 1;
+  text-align: left;
+}
+
+.hero-text h3 {
+  color: #f2b705;
+  margin: 0;
+}
+
+.hero-text h1 {
+  font-size: 2.6rem;
+  line-height: 1.2;
+  margin: 10px 0;
+}
+
+.typing-line {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #f2b705;
+  margin: 0 0 15px;
+  min-height: 1.6em;
+}
+
+.cursor {
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.hero-desc {
+  color: white;
+  max-width: 500px;
+}
+
+/* ===== Buttons ===== */
+.hero-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #f2b705;
+  color: #14213d;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  border: 2px solid #f2b705;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: white;
+}
+
+.btn-small {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+/* ===== Profile photo ===== */
+.photo-frame {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid #f2b705;
+  flex-shrink: 0;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transform: scale(1.5);
+  transform-origin: center 25%;
+}
+
+/* ===== Social icons ===== */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.social-icons a {
+  width: 48px;
+  height: 48px;
+  border: 2px solid #f2b705;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f2b705;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background-color: #f2b705;
+  color: #14213d;
+}
+
+.social-icons svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* ===== Main content ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  padding: 30px 0;
+  border-bottom: 1px solid #d9dccf;
+}
+
+h2 {
+  color: #1f7a4d;
+}
+
+/* ===== About ===== */
+.about-grid {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-photo {
+  width: 220px;
+  height: 220px;
+}
+
+.about-grid h3 {
+  margin-top: 0;
+}
+
+/* ===== Cards ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  border-top: 4px solid #f2b705;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #14213d;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #14213d;
+  color: #f2b705;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+/* ===== Contact ===== */
+.contact-links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 15px 0 25px;
+}
+
+.contact-links a {
+  padding: 8px 18px;
+  border: 2px solid #1f7a4d;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-links a:hover {
+  background-color: #1f7a4d;
+  color: white;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-form button {
+  align-self: flex-start;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #55607a;
+}
+
+/* ===== Back to top button ===== */
+.back-to-top {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: #f2b705;
+  color: #14213d;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 800px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 12px 16px;
+  }
+
+  .nav-btn {
+    display: none;
+  }
+
+  .about-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero-desc {
+    margin: 0 auto;
+  }
+
+  .social-icons,
+  .hero-buttons {
+    justify-content: center;
+  }
+}
