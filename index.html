@@ -1,137 +1,320 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bantihun Kassay | Computer Science Student</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bantihun Kassay| Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+          rel="stylesheet">
+
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-  <header>
-  <div class="hero">
-    <div class="hero-text">
-      <h3>Hello, Everyone!</h3>
-      <h1>I'm Bantihun Kassay</h1>
-      <p>Computer Science Student</p>
-      <p class="hero-desc">
-        I am a Computer Science student learning web development and building modern websites using HTML, CSS and JavaScript.
-      </p>
-      <div class="social-icons">
-  <a href="https://github.com/bantihunkassay363-afk" target="_blank" aria-label="GitHub">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-    </svg>
-  </a>
-  <a href="https://t.me/bantihunkassay" target="_blank" aria-label="Telegram">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="22" y1="2" x2="11" y2="13"/>
-      <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-    </svg>
-  </a>
-  <a href="https://www.facebook.com/Bantikassay" target="_blank" aria-label="Facebook">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
-  </svg>
-</a>
-</div>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn">My Projects</a>
-        <a href="#contact" class="btn btn-outline">Contact Me</a>
-      </div>
-    </div>
+    <!-- HEADER -->
+    <header class="header">
 
-    <div class="photo-frame">
-      <img src="image/me.jpg" alt="My photo" class="profile-photo">
-   
-    </div>      
-  </div>        
+        <a href="#home" class="logo">
+            Bantihun<span>Kassay</span>
+        </a>
 
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+        <i class="bx bx-menu" id="menu-icon"></i>
 
-  
-</header>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-  <main>
-    <section id="about">
-      <h2>About me</h2>
-      <p>I am a third-year Computer Science student at Jinka University in Ethiopia. I enjoy solving problems with code and learning how technology works.</p>
-      <p>My goal is to finish my degree, build useful projects, and work as a software developer.</p>
-    </section>
-    <section id="services">
-  <h2>My Services</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Web Development</h3>
-      <p>Creating websites using HTML, CSS and JavaScript.</p>
-    </div>
-    <div class="card">
-      <h3>Graphic Design</h3>
-      <p>Creating creative and attractive digital designs.</p>
-    </div>
-    <div class="card">
-      <h3>Programming</h3>
-      <p>Learning programming and developing software projects.</p>
-    </div>
-  </div>
-</section>
+        <a href="#contact" class="contact-btn">Contact Me</a>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Python</li>
-        <li>Java</li>
-        <li>Git and GitHub</li>
-      </ul>
+    </header>
+
+
+    <!-- HOME -->
+    <section class="home" id="home">
+
+        <div class="home-content reveal">
+
+            <h3>Hello, Guys!</h3>
+
+            <h1>I'm <span>Bantihun Kassay</span></h1>
+
+            <h2 class="typing-text">
+                I'm a <span id="typing"></span>
+            </h2>
+
+            <p>
+                I am a Computer Science student learning web development
+                and building modern websites using Python,Html, CSS and JavaScript.
+                I enjoy learning technology and creating useful projects.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#projects" class="btn">My Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+
+        </div>
+
+        <div class="home-image reveal">
+           <img src="image/me.jpg" alt="Bantihun Kassay profile picture">
+           </div>
+
     </section>
 
-  <section id="projects">
-  <h2>My Projects</h2>
-  <div class="cards">
-    <div class="card">
-      <span class="tag">HTML · CSS</span>
-      <h3>Personal Website</h3>
-      <p>A personal portfolio website built with HTML and CSS.</p>
-    </div>
-    <div class="card">
-      <span class="tag">Java</span>
-      <h3>Grade Student System</h3>
-      <p>A Java program for calculating student grades and GPA.</p>
-    </div>
-    <div class="card">
-      <span class="tag">Database</span>
-      <h3>Banking Management System</h3>
-      <p>A database project for managing banking information.</p>
-    </div>
-  </div>
-</section>
 
-   <section id="contact">
-  <h2>Contact Me</h2>
-  <form class="contact-form" action="mailto:bantikassay363@gmail.com" method="post" enctype="text/plain">
-    <input type="text" name="name" placeholder="Your name" required>
-    <input type="email" name="email" placeholder="Your email" required>
-    <textarea name="message" rows="5" placeholder="Your message" required></textarea>
-    <button type="submit" class="btn">Send Message</button>
-  </form>
-  <p>Email: <a href="mailto:bantikassay363@gmail.com">bantikassay363@gmail.com</a></p>
-</section>
-  </main>
-  
+    <!-- ABOUT -->
+    <section class="about" id="about">
 
-<footer>
-  <p>© 2026 Bantihun Kassay. All rights reserved.</p>
-</footer>
+        <h2 class="section-title reveal">
+            About <span>Me</span>
+        </h2>
+
+        <div class="about-content">
+
+            <div class="about-image reveal">
+               <img src="image/me.jpg" alt="Bantihun Kassay">
+            </div>
+
+            <div class="about-text reveal">
+
+                <h3>Computer Science Student</h3>
+
+                <p>
+                    My name is Bantihun Kassay. I am interested in
+                    programming, technology and computer science.
+                    I am learning different programming languages
+                    and developing my technical skills.
+                    My goal is to become a professional programmer.
+                </p>
+
+                <a href="#contact" class="btn">Contact Me</a>
+
+            </div>
+
+        </div>
+
+    </section>
 
 
- 
+    <!-- SERVICES -->
+    <section class="services" id="services">
+
+        <h2 class="section-title reveal">
+            My <span>Services</span>
+        </h2>
+
+        <div class="services-container">
+
+            <div class="service-card reveal">
+                <i class="bx bx-code-alt"></i>
+                <h3>Web Development</h3>
+                <p>
+                    Creating responsive websites using HTML, CSS
+                    and JavaScript.
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <i class="bx bx-palette"></i>
+                <h3>Graphic Design</h3>
+                <p>
+                    Creating creative and attractive digital designs
+                    for different purposes.
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <i class="bx bx-laptop"></i>
+                <h3>Programming</h3>
+                <p>
+                    Learning programming and developing software
+                    projects to solve problems.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+
+        <h2 class="section-title reveal">
+            My <span>Projects</span>
+        </h2>
+
+        <div class="projects-container">
+
+            <div class="project-card reveal">
+                <i class="bx bx-globe"></i>
+                <h3>Personal Website</h3>
+                <p>
+                    A personal portfolio website built using
+                    HTML, CSS and JavaScript.
+                </p>
+               <a href="https://github.com/bantihunkassay363-afk/my-personal-website"
+               target="_blank"
+               rel="noopener noreferrer">
+              View Project
+               </a>
+            </div>
+
+            <div class="project-card reveal">
+                <i class="bx bx-calculator"></i>
+                <h3>Grade Student System</h3>
+                <p>
+                    A Java program for calculating student grades
+                    and GPA.
+                </p>
+                <!-- Grade Student System -->
+               <a href="https://github.com/bantihunkassay363-afk/grade-student-system" 
+               target="_blank" rel="noopener noreferrer">
+               View Project
+            </a>
+                
+            
+            </div>
+
+            <div class="project-card reveal">
+                <i class="bx bx-credit-card"></i>
+                <h3>Banking Management System</h3>
+                <p>
+                    A database project for managing banking
+                    information and transactions.
+                </p>
+             <!-- Banking Management System -->
+         <a href="https://github.com/bantihunkassay363-afk/banking-management-system" 
+         target="_blank" rel="noopener noreferrer">
+        View Project
+           </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2 class="section-title reveal">
+            Contact <span>Me</span>
+        </h2>
+
+        <p class="contact-description reveal">
+            Feel free to contact me through my social media accounts
+            or email. I would be happy to hear from you.
+        </p>
+
+        <div class="contact-email reveal">
+            <i class="bx bx-envelope"></i>
+            <a href="mailto:bantihunkassay363@gmail.com">
+                bantihunkassay363@gmail.com
+            </a>
+        </div>
+
+        <!-- SOCIAL LINKS AT THE BOTTOM -->
+        <div class="social-links reveal">
+
+          <a href="https://github.com/bantihunkassay363-afk"
+              target="_blank"
+               rel="noopener noreferrer"
+                aria-label="GitHub">
+                <i class="bx bxl-github"></i>
+                </a>
+
+            <a href="https://www.youtube.com/@BantihunKassay-g5r9w"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube">
+             <i class="bx bxl-youtube"></i>
+              </a>
+
+           <a href="https://t.me/bantihunkassay"
+            target="_blank"
+             rel="noopener noreferrer"
+            aria-label="Telegram">
+           <i class="bx bxl-telegram"></i>
+        </a>
+
+           <a href="https://www.instagram.com/bantikassay/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram">
+            <i class="bx bxl-instagram"></i>
+             </a>
+
+            <a href="https://www.facebook.com/profile.php?id=100076895211405"
+                 target="_blank"
+                rel="noopener noreferrer"
+               aria-label="Facebook">
+              <i class="bx bxl-facebook"></i>
+            
+        </a>
+
+         </div>
+
+        <!-- CONTACT FORM -->
+        <form class="contact-form reveal"
+              action="mailto:bantihunkassay363@gmail.com"
+              method="post"
+              enctype="text/plain">
+
+            <input type="text"
+                   name="name"
+                   placeholder="Your Name"
+                   aria-label="Your Name"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Your Email"
+                   aria-label="Your Email"
+                   required>
+
+            <textarea name="message"
+                      placeholder="Your Message"
+                      aria-label="Your Message"
+                      rows="6"
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © <span id="year">2026</span> Bantihun Kassay.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+    <a href="#home" class="back-to-top" id="back-to-top"
+       aria-label="Back to top">
+        <i class="bx bx-up-arrow-alt"></i>
+    </a>
+
 </body>
 </html>
